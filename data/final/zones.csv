@@ -1,0 +1,7 @@
+zone_id,zone,side,km_from_shop
+Z1,Yaba,mainland,3.1
+Z2,Surulere,mainland,4.4
+Z3,Ikeja,mainland,7.9
+Z4,Victoria Island,island,9.8
+Z5,Lekki,island,14.6
+Z6,Ajah,island,21.5

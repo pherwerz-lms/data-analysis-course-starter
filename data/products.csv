@@ -1,0 +1,25 @@
+product_id,product,category,list_price
+P01,Rice 5 kg,Grains,9500
+P02,Rice 25 kg,Grains,43000
+P03,Beans 2 kg,Grains,4200
+P04,Garri 2 kg,Grains,2100
+P05,Semovita 2 kg,Grains,3400
+P06,"Yam, medium",Fresh,3800
+P07,"Plantain, bunch",Fresh,4500
+P08,Tomatoes 1 kg,Fresh,2600
+P09,Peppers 500 g,Fresh,1800
+P10,Onions 1 kg,Fresh,1600
+P11,"Oranges, dozen",Fresh,2400
+P12,Palm oil 1 l,Cooking,2900
+P13,Groundnut oil 3 l,Cooking,9800
+P14,Seasoning cubes,Cooking,1200
+P15,"Tomato paste, pack",Cooking,3000
+P16,Salt 1 kg,Cooking,700
+P17,"Eggs, crate",Protein,6200
+P18,"Chicken, whole",Protein,8700
+P19,Dried fish 500 g,Protein,5600
+P20,Milk powder 800 g,Protein,7400
+P21,"Water, 12 bottles",Drinks,2200
+P22,"Malt drink, 6 cans",Drinks,4100
+P23,Orange juice 1 l,Drinks,1900
+P24,"Tea, 100 bags",Drinks,2700
