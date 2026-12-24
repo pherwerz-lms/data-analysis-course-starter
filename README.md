@@ -19,3 +19,7 @@ Keep your own notebooks in this folder, beside `compose.yaml`. The lesson "Setti
 - `data/project/online_retail.csv`: Online Retail, D. Chen, UCI Machine Learning Repository, https://doi.org/10.24432/C5BW33, licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Only the rows from June to August 2011, saved as CSV. No value was changed.
 - `data/four_sets.csv`: F. J. Anscombe, "Graphs in Statistical Analysis", The American Statistician 27 (1), 1973.
 - All other files are made up for the course. The rainfall is not a measurement.
+
+## Licence
+
+The code and the invented data in this repository are under the MIT licence: see `LICENSE`. You may copy, change and publish them, as long as the notice stays. Material that comes from others keeps its own licence, as named above.
